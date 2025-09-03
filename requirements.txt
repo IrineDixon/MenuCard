@@ -1,0 +1,15 @@
+# Runtime
+node>=18
+npm>=8
+
+# App dependencies (installed via package.json)
+react==19.x
+react-dom==19.x
+
+# Dev tools
+vite==7.x
+@vitejs/plugin-react==5.x
+tailwindcss==4.x
+@tailwindcss/postcss==^8
+postcss==8.x
+autoprefixer==10.x
